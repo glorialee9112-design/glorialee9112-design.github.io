@@ -221,7 +221,7 @@
     }
 
     .fact-list { list-style: none; display: grid; gap: 2px; font-size: 14.5px; color: var(--ink); }
-    .fact-list li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--line); line-height: 1.6; }
+    .fact-list li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--line); line-height: 1.6; word-break: keep-all; }
     .fact-list li:last-child { border-bottom: none; }
     .fact-list strong { color: var(--accent-dark); font-weight: 600; }
     .fact-list a { color: var(--accent-dark); font-weight: 600; }
@@ -231,11 +231,12 @@
     .faq-item summary {
       font-size: 15.5px; font-weight: 600; cursor: pointer; list-style: none;
       display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
+      word-break: keep-all;
     }
     .faq-item summary::-webkit-details-marker { display: none; }
     .faq-item summary::after { content: "+"; color: var(--accent); font-size: 19px; line-height: 1; font-weight: 500; flex: 0 0 auto; }
     .faq-item[open] summary::after { content: "\2013"; }
-    .faq-item p { margin-top: 12px; font-size: 14px; color: var(--muted); line-height: 1.7; }
+    .faq-item p { margin-top: 12px; font-size: 14px; color: var(--muted); line-height: 1.7; word-break: keep-all; }
     .faq-item p + p { margin-top: 8px; }
     .faq-item a { color: var(--accent-dark); font-weight: 600; }
 
@@ -635,7 +636,7 @@
   <section id="facts" aria-label="글로리아 바이올린 레슨 한눈에 보기">
     <div class="sec-head">
       <span>AT A GLANCE</span>
-      <h2 class="serif">글로리아 바이올린 레슨 한눈에 보기</h2>
+      <h2 class="serif" style="word-break: keep-all;">글로리아 바이올린 레슨 한눈에 보기</h2>
     </div>
     <div class="card">
       <ul class="fact-list">
