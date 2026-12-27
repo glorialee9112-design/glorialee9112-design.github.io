@@ -49,7 +49,7 @@
 - KakaoTalk channel: http://pf.kakao.com/_CxlPnn
 - Call or text (SMS): +82-10-2268-9891
 - Instagram: https://www.instagram.com/gloriaviolinclass
-- Payment: PayPal or Wise (international), bank transfer (Korea)
+- Payment: Remitly (international, bank deposit in KRW), bank transfer (Korea)
 
 ## Optional
 - [English page — full details, FAQ and booking](https://glorialee9112-design.github.io/en/)
